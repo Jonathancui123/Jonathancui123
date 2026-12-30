@@ -1,12 +1,6 @@
 ### Hi there, I'm Jonathan! 👋
 
 [Lets connect](https://www.linkedin.com/in/jonathan-cui/)!
-
-- 🔭 I’m working on a [real-time whiteboarding and coding platform](https://itsohana.com) for friends 💻
-- 🐣 I've built an automatic [party playlist curator](https://autodj.party/) 🎶, and a [drag and drop editor](https://github.com/Jonathancui123/Scribbit) that ingests handwritten notes 📝
-- 💬 Ask me about my favorite ramen
-
-
 <!--
 **Jonathancui123/Jonathancui123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
